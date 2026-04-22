@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Card Teste</title>
+</head>
+
+<body>
+
+<div id="app"></div>
+
+<script>
+  const app = document.getElementById("app");
+
+  const card = document.createElement("div");
+  card.style.width = "300px";
+  card.style.border = "1px solid black";
+  card.style.borderRadius = "10px";
+  card.style.padding = "10px";
+
+  const img = document.createElement("img");
+  img.src = "images.jfif";
+  img.style.width = "100%";
+
+  const nome = document.createElement("h2");
+  nome.innerText = "Vex";
+
+  const desc = document.createElement("p");
+  desc.innerText = "Demônio travesso do Freak Circus 😈";
+
+  card.appendChild(img);
+  card.appendChild(nome);
+  card.appendChild(desc);
+
+  app.appendChild(card);
+</script>
+
+</body>
+</html>
